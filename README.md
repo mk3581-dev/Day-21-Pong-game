@@ -1,7 +1,7 @@
 # 🏓 Pong Game (Python Turtle)
 
 A classic **Pong Game** built using **Python** and the **Turtle Graphics** module.  
-This project is part of **Day 22 – Angela Yu’s 100 Days of Code (Python Bootcamp)** and focuses on Object-Oriented Programming, collision detection, and game loops.
+This project is part of **Day 21 – Angela Yu’s 100 Days of Code (Python Bootcamp)** and focuses on Object-Oriented Programming, collision detection, and game loops.
 
 ---
 
